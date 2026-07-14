@@ -1,0 +1,77 @@
+<RCC>
+    <qresource prefix="/">
+        <file>images/chat.svg</file>
+        <file>images/chat2.svg</file>
+        <file>images/contact.svg</file>
+        <file>images/contact2.svg</file>
+        <file>images/circle.svg</file>
+        <file>images/collect.svg</file>
+        <file>images/collect2.svg</file>
+        <file>images/folder.svg</file>
+        <file>images/phone.svg</file>
+        <file>images/search.svg</file>
+        <file>images/watch.svg</file>
+        <file>images/applet.svg</file>
+        <file>images/more.svg</file>
+        <file>images/max.svg</file>
+        <file>images/close.svg</file>
+        <file>images/close2.svg</file>
+        <file>images/min.svg</file>
+        <file>images/max3.svg</file>
+        <file>images/sticky.svg</file>
+        <file>images/sticky2.svg</file>
+        <file>images/plus.svg</file>
+        <file>images/search2.svg</file>
+        <file>images/mute.svg</file>
+        <file>images/info.svg</file>
+        <file>images/headshot.svg</file>
+        <file>images/wechat.svg</file>
+        <file>images/man.svg</file>
+        <file>images/screenshot.svg</file>
+        <file>images/smile.svg</file>
+        <file>images/chat3.svg</file>
+        <file>images/folder2.svg</file>
+        <file>images/telphone.svg</file>
+        <file>images/video.svg</file>
+        <file>images/video2.svg</file>
+        <file>images/ic_retangle_left.svg</file>
+        <file>images/ic_retangle_right.svg</file>
+        <file>images/select.svg</file>
+        <file>images/select2.svg</file>
+        <file>images/woman.svg</file>
+        <file>images/addFriend.svg</file>
+        <file>images/search.png</file>
+        <file>images/arrow-right.png</file>
+        <file>images/icon/avatar.png</file>
+        <file>images/icon/avatar2.png</file>
+        <file>images/icon/logo.ico</file>
+        <file>images/eye_off.png</file>
+        <file>images/eye_on.png</file>
+        <file>images/loginWndBack.jpg</file>
+        <file>images/btn_close.png</file>
+    </qresource>
+    <qresource prefix="/icons">
+        <file alias="calendar-days.svg">resources/icons/calendar-days.svg</file>
+        <file alias="chart-column.svg">resources/icons/chart-column.svg</file>
+        <file alias="chevron-down.svg">resources/icons/chevron-down.svg</file>
+        <file alias="circle-alert.svg">resources/icons/circle-alert.svg</file>
+        <file alias="circle-check.svg">resources/icons/circle-check.svg</file>
+        <file alias="circle-off.svg">resources/icons/circle-off.svg</file>
+        <file alias="clipboard-list.svg">resources/icons/clipboard-list.svg</file>
+        <file alias="lock-keyhole.svg">resources/icons/lock-keyhole.svg</file>
+        <file alias="log-out.svg">resources/icons/log-out.svg</file>
+        <file alias="package.svg">resources/icons/package.svg</file>
+        <file alias="pencil.svg">resources/icons/pencil.svg</file>
+        <file alias="plus.svg">resources/icons/plus.svg</file>
+        <file alias="refresh-cw.svg">resources/icons/refresh-cw.svg</file>
+        <file alias="save.svg">resources/icons/save.svg</file>
+        <file alias="scan-line.svg">resources/icons/scan-line.svg</file>
+        <file alias="search.svg">resources/icons/search.svg</file>
+        <file alias="settings.svg">resources/icons/settings.svg</file>
+        <file alias="shopping-cart.svg">resources/icons/shopping-cart.svg</file>
+        <file alias="square-pen.svg">resources/icons/square-pen.svg</file>
+        <file alias="trash-2.svg">resources/icons/trash-2.svg</file>
+        <file alias="user-round.svg">resources/icons/user-round.svg</file>
+        <file alias="x.svg">resources/icons/x.svg</file>
+    </qresource>
+</RCC>

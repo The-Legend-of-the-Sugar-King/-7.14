@@ -1,0 +1,19 @@
+1.新增mysql.h mysql.cpp文件
+2.修改data_struct.h 25 行 OrderInfo结构体
+	新增orderId字段
+3.data_persist.h
+	增加addProduct,udateProduct,deleteProduct函数 引入mysql.h
+	增加辅助函数checkRes
+	增加类成员mysql
+4.data_persist.cpp
+	11 -> 增加mysql初始化判断逻辑 后端记得补全初始化失败逻辑
+	31 -> warning函数逻辑有误 error判空无效
+	103 -> loadProducts函数 改用数据库实现
+	238 -> loadOrders函数 改用数据库实现
+	327 -> loadSales 改用数据库实现
+	922 -> 新增addProduct updateProduct deleteProduct函数 全部采用数据库实现
+5.market_server_product.cpp
+	216 -> onAddProduct函数 改用数据库持久化
+	289 -> onChangeProductPrice函数 改用数据库持久化
+	347 -> onAddProductStock函数 改用数据库持久化
+	407 -> onChangeProductCondition 
